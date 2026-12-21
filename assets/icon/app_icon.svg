@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#F72585"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFEA00"/>
+      <stop offset="1" stop-color="#D50000"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="430" fill="url(#glow)"/>
+  <!-- timeline ring: track and 3/4 progress -->
+  <circle cx="512" cy="512" r="330" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="64"/>
+  <path d="M512,182 A330,330 0 1,1 182,512" fill="none" stroke="#FFFFFF" stroke-width="64" stroke-linecap="round"/>
+  <!-- milestone dots -->
+  <circle cx="842" cy="512" r="40" fill="#FFC107" stroke="#FFFFFF" stroke-width="14"/>
+  <circle cx="512" cy="842" r="40" fill="#06D6A0" stroke="#FFFFFF" stroke-width="14"/>
+  <circle cx="182" cy="512" r="40" fill="#00B4D8" stroke="#FFFFFF" stroke-width="14"/>
+  <!-- flame -->
+  <path d="M512,300 C566,372 650,424 650,548 C650,664 580,740 512,748 C444,740 374,664 374,548 C374,488 402,440 430,404 C438,446 452,474 478,488 C466,410 476,350 512,300 Z" fill="url(#flame)"/>
+  <ellipse cx="512" cy="600" rx="74" ry="108" fill="#FFEA00"/>
+</svg>
